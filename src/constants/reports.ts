@@ -6,7 +6,7 @@ export const reportCards = [
     { title: "Products Sold", value: "950", icon: "box-seam", bgColor: "bg-info" },
   ];
   
-  // Sales Chart Data new
+  // Sales Chart Data
   export const salesChartData = {
     labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
     datasets: [
